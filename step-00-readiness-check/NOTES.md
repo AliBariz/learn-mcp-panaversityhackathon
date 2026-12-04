@@ -7,7 +7,7 @@
 | Node.js | v24.7.0 |
 | npm | 11.5.1 |
 | git | 2.43.0.windows.1 |
-| Wrangler (`npx wrangler --version`) | Check timed out in this environment; rerun locally to confirm |
+| Wrangler (`npx wrangler --version`) | 4.170.0 |
 
 ## Check results
 
