@@ -59,12 +59,22 @@ The production branch had the schema but no sales data for the signed-in company
 
 ## Practice
 
-Practice: 1 B, 2 C, 3 A, 4 D, 5 B, 6 A, 7 D, 8 C, 9 C, 10 B
+Practice: 
+1.B
+2.C
+3.A
+4.D
+5.B 
+6.A
+7.D 
+8.C 
+9.C 
+10.B
 
 ## Reflection
 
-What I learned: how to put Hyperdrive, a least-privilege role and forced row-level security together so a bug in one query does not expose another company's rows.
+What I learned: I learned how to use hyperdrive and forced row-level security.
 
-What was hard and how I got past it: the local Hyperdrive connection and the `pg` module resolution in Vitest both failed at first, so I used a direct local connection string for development and a separate Node config for the database tests.
+What was hard and how I got past it: At first, the local Hyperdrive connection didn't work, and Vitest couldn't resolve the pg module either. I solved it by connecting straight to the database with a local connection string during development
 
 What I will learn next on my own: how to extend the same tenant-scoped pattern to background jobs, where the user may be removed or demoted after the job starts.
