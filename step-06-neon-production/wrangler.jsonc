@@ -1,0 +1,29 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "learn-mcp-step-06",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-06",
+  "alias": {
+    "zod/v4": "zod"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "NOTES",
+      "id": "7513fa71ac054e0ea27bed1c5032fb5f"
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "learn-mcp-step-06-auth",
+      "database_id": "8d0a4796-fa19-43a4-9023-35631f1159a3",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "d8067db13457428582c7c6218c46c058"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+BETTER_AUTH_SECRET=replace-with-a-32-byte-random-secret
+
+# Direct owner URL for migrations and seeding (no -pooler in the host).
+DATABASE_URL=postgresql://neondb_owner:password@direct-host/neondb?sslmode=require
+
+# Direct app-role URL used by wrangler dev through the HYPERDRIVE binding.
+CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE=postgresql://stockroom_app:password@direct-host/neondb?sslmode=require
+
+# Test branch URLs. These are only for npm test and must not point at dev or production.
+TEST_DATABASE_URL=postgresql://neondb_owner:password@test-direct-host/neondb?sslmode=require
+TEST_APP_DATABASE_URL=postgresql://stockroom_app:password@test-direct-host/neondb?sslmode=require
+
+# Used once by npm run db:set-password. Do not commit a real value.
+APP_DB_PASSWORD=replace-with-a-32-byte-random-password
