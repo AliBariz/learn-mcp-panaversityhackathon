@@ -1,0 +1,1 @@
+# Numbered migrations live here. Run them with npm run db:migrate.
